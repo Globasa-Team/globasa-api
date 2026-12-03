@@ -53,6 +53,7 @@ function customExceptionHandler(\Throwable $e)
     } else {
         error_log($e->getMessage());
     }
+    exit(20);
 }
 
 set_exception_handler('WorldlangDict\Examples\customExceptionHandler');

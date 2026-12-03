@@ -121,7 +121,7 @@ if (key_exists('file', $opt)) {
 \pard\m($new_csv_filename, "New CSV file");
 if (empty($new_csv_filename)) {
     print("No input file specified\n");
-    exit(0);
+    exit(1);
 }
 
 try {
@@ -138,9 +138,9 @@ try {
     // I18n::update();
 
     // Finish up
-    \pard\m($import_report, "Parse report");
+    \pard\print_array_inline($import_report, "Parse report");
     $cfg['log']->add_report($import_report, "Import Report");
-    \pard\m($dev_report, "Developer report");
+    \pard\print_array_inline($dev_report, "Developer report");
     $cfg['log']->add_report($dev_report, "Developer Report");
     $cfg['log']->add("Script complete", 5);
     $cfg['log']->email_log($cfg);
@@ -149,5 +149,6 @@ try {
     \pard\end();
 } catch (Throwable $t) {
     \pard\print_throwable($t);
+    exit(10);
 }
 \pard\app_finished();

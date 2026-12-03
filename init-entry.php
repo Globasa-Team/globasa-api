@@ -41,7 +41,7 @@ try {
 } catch (Throwable $t) {
     error_log($t->getMessage());
     print($t->getMessage());
-    exit(1);
+    exit(11);
 }
 
 try {
@@ -61,5 +61,5 @@ try {
 } catch (Throwable $t) {
     error_log($t->getMessage());
     print($t->getMessage());
-    exit(1);
+    exit(12);
 }
