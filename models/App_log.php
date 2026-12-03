@@ -54,7 +54,7 @@ class App_log
         $this->add($title . " (add log)");
         foreach ($report as $data) {
             if (is_array($data)) {
-                $this->add(text: "_" . $data['term'] . "_ : " . $data['msg'], indent: true);
+                $this->add(text: "_" . $data['term'] . "_: " . $data['msg'], indent: true);
             } else {
                 $this->add(text: $data . " (**This log entry didn't have a term**)", indent: true);
                 print($data . PHP_EOL);
