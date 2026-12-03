@@ -1,6 +1,6 @@
 <?php
 
-if (phpversion() < 80500) { // PHP 8.5
+if (PHP_VERSION_ID < 80500) { // PHP 8.5
 
     function array_first(array $array): mixed
     {
